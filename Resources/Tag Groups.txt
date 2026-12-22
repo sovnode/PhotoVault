@@ -1,0 +1,1015 @@
+# PhotoVault tag groups
+#
+# Which group each tag is listed under when you set up a smart album's tag
+# filter. PhotoVault reads this file each time it opens, so changing it never
+# needs a new version of the app. Edit it in any text editor.
+#
+#   [Group name]   starts a group. Groups appear in the filter in this order,
+#                  each as a list you can open and close.
+#   a tag          one per line, listed under the group above it.
+#   # ...          a comment. Blank lines are ignored.
+#
+# Write tags the way PhotoVault shows them, without an "sg:" or other prefix.
+# Capitals don't matter, and a space and an underscore count as the same, so
+# "hiking trail" also matches "hiking_trail". A tag goes in the group its name
+# is listed under whichever tool wrote it, so your own keywords can be grouped
+# here too. A tag listed in two groups shows in both. A tag listed nowhere
+# shows under "Other".
+#
+# Groups are PhotoVault's own, and so are SigLIP 2's tags: both are kept in
+# PhotoVault's catalog, and nothing is ever written into your photos.
+#
+# This version sorts every one of SigLIP 2's 900 tags.
+
+[People]
+man
+woman
+boy
+girl
+child
+toddler
+baby
+teenager
+elderly person
+couple
+family
+group of people
+crowd
+selfie
+group selfie
+portrait
+person
+no people
+friends
+tourists
+hiker
+cyclist
+runner
+swimmer
+skier
+snowboarder
+surfer
+climber
+fisherman
+worker
+police officer
+musician
+performer
+bride
+groom
+wedding party
+
+[Faces]
+smiling
+laughing
+sunglasses
+beard
+eyes closed
+face close-up
+
+[Clothing]
+helmet
+bike helmet
+cycling jersey
+hat
+cap
+beanie
+cowboy hat
+jacket
+down jacket
+raincoat
+hoodie
+sweater
+t-shirt
+dress
+suit
+uniform
+swimsuit
+wetsuit
+shorts
+jeans
+hiking boots
+sneakers
+sandals
+backpack
+scarf
+gloves
+costume
+life jacket
+high-visibility vest
+hard hat
+
+[Shoes and socks]
+sneakers
+sandals
+
+[Hats and headwear]
+helmet
+hat
+beanie
+cowboy hat
+
+[Accessories]
+sunglasses
+backpack
+umbrella
+beach umbrella
+shopping bag
+medal
+glasses
+watch
+jewelry
+
+[Poses and actions]
+selfie
+hiking
+walking
+running
+cycling
+mountain biking
+road cycling
+riding a motorcycle
+driving
+swimming
+kayaking
+canoeing
+paddleboarding
+rafting
+boating
+sailing
+fishing
+camping
+picnic
+barbecue
+skiing
+snowboarding
+snowshoeing
+sledding
+ice skating
+rock climbing
+surfing
+skateboarding
+horseback riding
+golfing
+playing
+dancing
+eating
+drinking
+cooking
+shopping
+sightseeing
+taking a photo
+sitting
+standing
+lying down
+sleeping
+posing
+hugging
+waving
+pointing
+jumping
+reading
+working
+gardening
+playing music
+watching
+waiting
+celebrating
+cheering
+swinging
+
+[Animals]
+animal
+dog
+puppy
+cat
+kitten
+horse
+cow
+cattle
+bull
+calf
+sheep
+goat
+pig
+chicken
+rooster
+duck
+goose
+swan
+turkey
+donkey
+llama
+alpaca
+deer
+elk
+moose
+bear
+black bear
+grizzly bear
+coyote
+wolf
+fox
+rabbit
+squirrel
+chipmunk
+marmot
+raccoon
+skunk
+bison
+bighorn sheep
+mountain goat
+pronghorn
+lizard
+snake
+rattlesnake
+turtle
+tortoise
+frog
+fish
+trout
+salmon
+shark
+whale
+dolphin
+seal
+sea lion
+otter
+crab
+starfish
+jellyfish
+bird
+seagull
+pelican
+heron
+egret
+eagle
+bald eagle
+hawk
+owl
+vulture
+crow
+raven
+pigeon
+hummingbird
+woodpecker
+blue jay
+quail
+parrot
+peacock
+flamingo
+penguin
+butterfly
+bee
+dragonfly
+spider
+insect
+giraffe
+elephant
+zebra
+lion
+tiger
+monkey
+gorilla
+kangaroo
+camel
+zoo
+aquarium
+pet
+wildlife
+
+[Plants and flowers]
+tree
+trees
+pine tree
+redwood
+sequoia
+oak tree
+palm tree
+aspen
+birch
+joshua tree
+cactus
+fallen tree
+tree stump
+fall foliage
+leaves
+moss
+fern
+grass
+lawn
+bush
+hedge
+flower
+flowers
+wildflowers
+rose
+sunflower
+tulip
+poppy
+lupine
+cherry blossom
+lavender
+bouquet
+potted plant
+garden
+vineyard
+orchard
+crops
+wheat
+corn field
+hay
+mushroom
+pumpkin
+vegetable garden
+
+[Food and drink]
+food
+meal
+breakfast
+lunch
+dinner
+dessert
+pizza
+burger
+sandwich
+hot dog
+tacos
+burrito
+sushi
+noodles
+pasta
+salad
+soup
+steak
+seafood
+fish dish
+fries
+eggs
+pancakes
+bread
+pastry
+donut
+cake
+birthday cake
+cupcake
+cookies
+pie
+ice cream
+chocolate
+candy
+fruit
+apple
+banana
+oranges
+strawberries
+grapes
+watermelon
+vegetables
+cheese
+snacks
+coffee
+tea
+beer
+wine
+wine glass
+cocktail
+soda
+water bottle
+juice
+smoothie
+restaurant meal
+food truck
+farmers market
+grocery store
+picnic table
+campfire cooking
+grill
+bottle
+cup
+plate
+
+[Places]
+city
+downtown
+skyline
+town
+village
+main street
+street
+alley
+road
+highway
+freeway
+dirt road
+gravel road
+mountain road
+bike path
+sidewalk
+crosswalk
+intersection
+roundabout
+parking lot
+gas station
+rest area
+bridge
+suspension bridge
+covered bridge
+tunnel
+dam
+building
+skyscraper
+house
+cabin
+log cabin
+barn
+farm
+ranch
+farmhouse
+silo
+windmill
+wind turbine
+church
+cathedral
+temple
+mosque
+mission
+castle
+palace
+ruins
+monument
+statue
+memorial
+fountain
+lighthouse
+pier
+dock
+harbor
+marina
+boardwalk
+museum
+museum exhibit
+art gallery
+library
+school
+university campus
+stadium
+arena
+theater
+concert venue
+amusement park
+roller coaster
+ferris wheel
+carnival
+fairground
+playground
+park
+city park
+plaza
+market
+shop
+storefront
+mall
+restaurant
+cafe
+bar
+brewery
+winery
+hotel
+hotel room
+motel
+resort
+casino
+campground
+campsite
+rv park
+visitor center
+ranger station
+trailhead
+airport
+airport terminal
+train station
+bus station
+subway
+ferry terminal
+office
+factory
+power plant
+substation
+power lines
+construction site
+industrial
+mine
+oil field
+warehouse
+hospital
+cemetery
+ghost town
+historic building
+old west town
+chinatown
+neighborhood
+backyard
+front yard
+driveway
+garage
+porch
+deck
+patio
+balcony
+rooftop
+pool
+hot tub
+hot spring
+ski resort
+ski lift
+gondola
+golf course
+tennis court
+basketball court
+baseball field
+soccer field
+race track
+rodeo
+zoo enclosure
+indoors
+outdoors
+kitchen
+bedroom
+bathroom
+arch
+city lights
+railroad tracks
+car interior
+road sign
+
+[Nature and outdoors]
+outdoors
+landscape
+scenery
+viewpoint
+panorama
+mountain
+mountains
+mountain range
+mountain peak
+summit
+snowy mountains
+granite
+granite dome
+cliff
+canyon
+gorge
+valley
+meadow
+alpine meadow
+hill
+rolling hills
+ridge
+mountain pass
+volcano
+lava rock
+rock formation
+boulders
+arch
+hoodoo
+mesa
+butte
+badlands
+cave
+desert
+sand dunes
+salt flat
+dry lakebed
+sagebrush
+prairie
+grassland
+field
+farmland
+forest
+pine forest
+redwood forest
+woods
+burned forest
+jungle
+trail
+hiking trail
+switchbacks
+footbridge
+river
+creek
+stream
+rapids
+waterfall
+lake
+alpine lake
+mountain lake
+reservoir
+pond
+marsh
+wetland
+swamp
+glacier
+iceberg
+frozen lake
+ocean
+sea
+coast
+coastline
+beach
+sandy beach
+rocky beach
+tide pools
+waves
+surf
+bay
+island
+sea cliffs
+sea stack
+sand
+rocks
+pebbles
+water
+reflection
+underwater
+national park
+wilderness
+countryside
+garden path
+campfire
+tent
+camping gear
+wildfire
+smoke plume
+ice
+
+[Sky and weather]
+sky
+blue sky
+clouds
+cloudy
+overcast
+storm clouds
+thunderstorm
+lightning
+rain
+wet road
+puddle
+rainbow
+fog
+mist
+haze
+smoky sky
+snow
+snowing
+snowy
+ice
+frost
+icicles
+wind
+sunny
+sun
+sunlight
+sunbeams
+golden hour
+sunrise
+sunset
+dusk
+twilight
+night
+night sky
+stars
+milky way
+moon
+full moon
+city lights
+fireworks
+northern lights
+eclipse
+spring
+summer
+autumn
+winter
+
+[Vehicles]
+car
+cars
+suv
+pickup truck
+truck
+semi truck
+van
+camper van
+rv
+travel trailer
+jeep
+off-road vehicle
+atv
+classic car
+sports car
+race car
+police car
+fire truck
+ambulance
+school bus
+bus
+tractor
+farm equipment
+construction equipment
+excavator
+crane
+forklift
+motorcycle
+scooter
+bicycle
+bicycles
+road bike
+mountain bike
+gravel bike
+e-bike
+bike rack
+train
+freight train
+steam locomotive
+railroad tracks
+tram
+cable car
+airplane
+airplane window
+airplane wing
+small plane
+helicopter
+hot air balloon
+boat
+sailboat
+motorboat
+ferry
+ship
+cruise ship
+kayak
+canoe
+paddleboard
+raft
+jet ski
+car interior
+dashboard
+steering wheel
+traffic
+road trip
+parked car
+license plate
+electric vehicle charging
+
+[Home and furniture]
+living room
+kitchen
+dining room
+bedroom
+bathroom
+bed
+couch
+chair
+table
+desk
+bench
+fireplace
+window
+door
+stairs
+shelf
+television
+lamp
+rug
+curtains
+mirror
+christmas tree
+holiday decorations
+string lights
+candles
+hammock
+fence
+wall
+clock
+
+[Things]
+statue
+power lines
+television
+sign
+road sign
+trail sign
+street sign
+welcome sign
+neon sign
+billboard
+map
+trail map
+information board
+plaque
+flag
+american flag
+mailbox
+fence
+gate
+wall
+mural
+graffiti
+sculpture
+painting
+umbrella
+beach umbrella
+cooler
+camera
+phone
+laptop
+binoculars
+tripod
+drone
+book
+ticket
+receipt
+document
+whiteboard
+computer screen
+screenshot
+tools
+ladder
+rope
+chain
+bucket
+box
+luggage
+suitcase
+shopping bag
+toy
+stuffed animal
+balloon
+kite
+gift
+trophy
+medal
+race bib
+clock
+bell
+lantern
+fire
+fire pit
+firewood
+picnic blanket
+trash can
+bottle
+cup
+plate
+glasses
+watch
+jewelry
+keys
+money
+battery
+solar panel
+generator
+electrical panel
+machinery
+pipe
+tank
+antenna
+cell tower
+water tower
+street light
+traffic light
+bike lock
+bike computer
+cash register
+menu
+
+[Music]
+concert
+live music
+guitar
+piano
+drums
+band
+microphone
+festival
+
+[Sports and games]
+sports
+race
+bike race
+marathon
+finish line
+start line
+football
+soccer
+baseball
+basketball
+tennis
+golf
+hockey
+volleyball
+pickleball
+bowling
+gym
+yoga
+board game
+cards
+video game
+arcade
+pool table
+darts
+fishing rod
+skis
+snowboard
+surfboard
+skateboard
+frisbee
+ball
+scoreboard
+
+[Occasions]
+bride
+pumpkin
+birthday cake
+christmas tree
+fireworks
+festival
+party
+birthday
+wedding
+graduation
+christmas
+thanksgiving
+halloween
+easter
+fourth of july
+new year
+holiday
+parade
+festival crowd
+fair
+reunion
+dinner party
+vacation
+road trip stop
+ceremony
+church service
+funeral
+
+[Weapons and military]
+tank
+
+[Text and symbols]
+graffiti
+text
+handwriting
+menu
+logo
+number
+calendar
+chart
+diagram
+qr code
+
+[Photo style]
+portrait
+reflection
+photo
+close-up
+macro
+aerial view
+drone shot
+wide shot
+landscape photo
+panorama photo
+black and white
+sepia
+old photo
+film photo
+scanned photo
+blurry
+motion blur
+dark
+overexposed
+silhouette
+backlit
+low light
+long exposure
+bokeh
+selfie stick
+mirror selfie
+through a window
+from a car
+point of view
+handlebar view
+group photo
+candid
+posed
+screenshot image
+document photo
+food photo
+night photo
+time lapse
+video frame
+
+[Art and illustration]
+painting
